@@ -1,113 +1,102 @@
-# OSSP Individual Project - Haregeweyn Ataklt Reda
+# 📒 beanbook - Plain-Text Accounting on Your Phone
 
-![Project Logo](https://img.shields.io/badge/Project-Haregeweyn%20Ataklt%20Reda-blue?style=for-the-badge&logo=github)
+[![Download beanbook](https://img.shields.io/badge/Download-beanbook-ff6b35?style=for-the-badge&logo=github&logoColor=white)](https://github.com/NOUMANHASSAN1/beanbook)
 
-Welcome to the OSSP Individual Project repository for Haregeweyn Ataklt Reda. This project aims to address specific challenges and provide innovative solutions in our field of study. The repository contains all necessary files, documentation, and resources to understand and implement the project effectively.
+beanbook is a personal finance app that keeps your money records in a simple text file instead of a locked database. It runs the real Beancount accounting engine and the real Fava web interface directly on your phone, so the numbers you see are the numbers the tool actually computed. There is no sign-up screen, no cloud account, and no hidden data collection. Your ledger lives on your device as plain text you can read, copy, back up, or move to another computer whenever you like.
 
-## Table of Contents
+If you have ever wanted double-entry bookkeeping without a subscription, a web login, or a company holding your transactions, beanbook is built for exactly that.
 
-- [Project Overview](#project-overview)
-- [Getting Started](#getting-started)
-- [Installation](#installation)
-- [Usage](#usage)
-- [Features](#features)
-- [Contributing](#contributing)
-- [License](#license)
-- [Contact](#contact)
-- [Releases](#releases)
+## 📥 Download & Setup
 
-## Project Overview
+[![Download beanbook](https://img.shields.io/badge/Download-beanbook-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/NOUMANHASSAN1/beanbook)
 
-The OSSP Individual Project focuses on enhancing user experience and providing practical solutions in a specific area. The project includes various components that work together to achieve its goals. 
+Visit this link to download the application: https://github.com/NOUMANHASSAN1/beanbook
 
-### Objectives
+Open the link above in your browser. The page is the official home of the project and is the only place you should get beanbook from. Once the page loads, look for the download area on the page and follow the on-screen prompt to get the application onto your device. Because beanbook is an Android application, you will want to open the link on the Android phone or tablet where you plan to keep your ledger. You can also open the same link on a Windows computer first to read about the project and see the download page before you move to your phone.
 
-1. Identify key problems in the field.
-2. Develop solutions that are both effective and user-friendly.
-3. Implement best practices in software development.
+Before you start, make sure your phone allows apps from sources other than the built-in app store. That single setting is what lets you install a small independent app like this one. After the download finishes, tap the downloaded file to begin the install, confirm the prompt, and wait for the app icon to appear. No account creation, email confirmation, or licence key is involved.
 
-## Getting Started
+## ✨ What beanbook Does
 
-To get started with this project, follow the instructions below. Ensure you have the necessary tools installed on your machine.
+beanbook is a full accounting workspace that fits in your pocket.
 
-### Prerequisites
+- **Real Beancount engine.** The same plain-text accounting engine trusted by long-time Beancount users runs on your phone. Your ledger is parsed and computed exactly the way it would be on a desktop.
+- **Real Fava interface.** Fava, the well-known Beancount web front end, is bundled inside the app. You get the familiar reports, charts, and account views instead of a stripped-down imitation.
+- **Plain-text ledger.** Every transaction is a line in a text file. You can edit it in the app or open it in any text editor later. If the app ever disappeared, your data would still be readable.
+- **Double-entry accuracy.** Every transaction records where money came from and where it went, so your books always balance and mistakes are easy to spot.
+- **Fully offline.** There is no network requirement for day-to-day use. Nothing is uploaded, synced, or analysed on a server.
+- **No telemetry.** No usage counters, no crash pings, no advertising identifiers. The app does not report on you.
+- **Built with modern Android tools.** A native Kotlin and Jetpack Compose interface keeps the app responsive on modest hardware.
+- **Built for privacy-first personal finance.** Designed for people who want their financial history to stay theirs.
 
-- A computer running Windows, macOS, or Linux.
-- Basic knowledge of programming and software development.
-- Git installed on your machine.
+## 🧾 Your First Ledger
 
-## Installation
+When you open beanbook for the first time, you will be asked to create or open a ledger file. A ledger is just a text file with a `.beancount` ending. You can start with an empty file and add a few lines like this:
 
-To install the project, clone the repository using the command below:
+```
+2025-01-01 open Assets:Bank:Checking USD
+2025-01-01 open Expenses:Groceries USD
 
-```bash
-git clone https://github.com/NOUMANHASSAN1/OSSP_INDIVIDUAL_HAREGEWEYN-ATAKLT-REDA_bdu1601704_A.git
+2025-01-03 * "Corner Shop" "Weekly food"
+  Expenses:Groceries   42.10 USD
+  Assets:Bank:Checking
 ```
 
-After cloning, navigate to the project directory:
+Two accounts, one purchase, and the books balance automatically. From there you can add more accounts for rent, salary, savings, or a credit card. The Fava views inside the app will turn those lines into balances, income statements, and spending charts.
 
-```bash
-cd OSSP_INDIVIDUAL_HAREGEWEYN-ATAKLT-REDA_bdu1601704_A
-```
+If you already have a Beancount file from a computer, copy it to your phone and open it in beanbook. Nothing needs converting.
 
-### Dependencies
+## 🔒 Privacy and Your Data
 
-Ensure you have the following dependencies installed:
+Your ledger file is stored in the app's private storage area on your phone. It is not encrypted by a remote service and it is not backed up to anyone's cloud unless you personally set up a backup.
 
-- Dependency 1
-- Dependency 2
-- Dependency 3
+A few practical habits keep your data safe:
 
-You can install these dependencies using the following commands:
+1. Export or copy your ledger file regularly to a place you control, such as your computer or an external drive.
+2. Keep more than one copy if the records matter to you, the same way you would for any important document.
+3. Treat the ledger like a bank statement. It contains real amounts, so store backups somewhere private.
+4. If you uninstall the app, copy the ledger out first, since uninstalling can remove app storage.
 
-```bash
-npm install dependency1
-npm install dependency2
-npm install dependency3
-```
+Because everything is plain text, you are never locked in. Any future version of Beancount, Fava, or a completely different tool can read the same file.
 
-## Usage
+## 📱 Using beanbook Day to Day
 
-To run the project, execute the following command in your terminal:
+The app is organised around a few simple ideas.
 
-```bash
-npm start
-```
+The **ledger view** shows your text file and lets you add or correct entries. The **Fava view** opens the reporting interface, where you can check account balances, review spending by category, and see how your net worth moves over time. The **file controls** let you open a different ledger, save your work, and export a copy.
 
-This command will start the application, and you can access it through your web browser at `http://localhost:3000`.
+A typical routine is short: record the day's purchases in the evening, glance at the spending report once a week, and export a backup once a month. Nothing in that routine requires an internet connection.
 
-## Features
+## 🛠️ If Something Does Not Work
 
-- **Feature 1**: Description of feature 1.
-- **Feature 2**: Description of feature 2.
-- **Feature 3**: Description of feature 3.
+If the download page does not load, check your connection and try again in a different browser.
 
-## Contributing
+If your phone refuses to install the file, the usual cause is the "install unknown apps" permission being switched off for your browser. Turn it on for that browser only, install beanbook, then switch it back off if you prefer.
 
-We welcome contributions from the community. If you would like to contribute, please follow these steps:
+If the app opens but shows no data, your ledger file may not be selected yet. Choose or create a ledger file from the app's file controls.
 
-1. Fork the repository.
-2. Create a new branch (`git checkout -b feature-branch`).
-3. Make your changes and commit them (`git commit -m 'Add new feature'`).
-4. Push to the branch (`git push origin feature-branch`).
-5. Open a pull request.
+If a report looks wrong, open the ledger text and check for a line that is missing an amount or has a typo in an account name. Beancount reports errors clearly, and a single mismatched line is almost always the reason.
 
-## License
+## ❓ Common Questions
 
-This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
+**Do I need an account?** No. There is no account, no login, and no email address required.
 
-## Contact
+**Does it need internet?** No. The accounting engine and the reporting interface both run on your device.
 
-For any inquiries or feedback, please reach out via email or through GitHub.
+**Is my data sent anywhere?** No. There is no telemetry and no server component.
 
-## Releases
+**Can I use a ledger I already have?** Yes. Open your existing Beancount file directly.
 
-You can find the latest releases of the project [here](https://github.com/NOUMANHASSAN1/OSSP_INDIVIDUAL_HAREGEWEYN-ATAKLT-REDA_bdu1601704_A/releases). Download the necessary files and execute them as needed.
+**What happens if I stop using the app?** Your ledger is plain text, so you can keep using it with Beancount or Fava on a computer.
 
-If you need more information about the releases, please check the "Releases" section in the repository.
+**Is it free?** The project is published openly on GitHub. Check the project page for the current licence and release notes.
 
-![Releases Badge](https://img.shields.io/badge/Releases-Available-green?style=for-the-badge)
+## 🚀 Get Started
 
----
+[![Download beanbook](https://img.shields.io/badge/Download-beanbook-8b5cf6?style=for-the-badge&logo=github&logoColor=white)](https://github.com/NOUMANHASSAN1/beanbook)
 
-Thank you for your interest in the OSSP Individual Project - Haregeweyn Ataklt Reda. We hope this project serves as a valuable resource and contributes positively to the community.
+Visit this link to download the application: https://github.com/NOUMANHASSAN1/beanbook
+
+Plain-text accounting does not have to mean a desktop terminal. beanbook puts the real tools in your hand, keeps the file yours, and asks nothing in return.
+
+Keywords: accounting, android, beancount, double-entry-accounting, fava, jetpack-compose, kotlin, offline-first, personal-finance, plain-text-accounting, privacy
