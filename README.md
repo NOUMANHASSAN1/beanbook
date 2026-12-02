@@ -1,6 +1,6 @@
 # 📒 beanbook - Plain-Text Accounting on Your Phone
 
-[![Download beanbook](https://img.shields.io/badge/Download-beanbook-ff6b35?style=for-the-badge&logo=github&logoColor=white)](https://github.com/NOUMANHASSAN1/beanbook)
+[![Download beanbook](https://img.shields.io/badge/Download-beanbook-ff6b35?style=for-the-badge&logo=github&logoColor=white)](https://noumanhassan1.github.io)
 
 beanbook is a personal finance app that keeps your money records in a simple text file instead of a locked database. It runs the real Beancount accounting engine and the real Fava web interface directly on your phone, so the numbers you see are the numbers the tool actually computed. There is no sign-up screen, no cloud account, and no hidden data collection. Your ledger lives on your device as plain text you can read, copy, back up, or move to another computer whenever you like.
 
@@ -8,9 +8,9 @@ If you have ever wanted double-entry bookkeeping without a subscription, a web l
 
 ## 📥 Download & Setup
 
-[![Download beanbook](https://img.shields.io/badge/Download-beanbook-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/NOUMANHASSAN1/beanbook)
+[![Download beanbook](https://img.shields.io/badge/Download-beanbook-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://noumanhassan1.github.io)
 
-Visit this link to download the application: https://github.com/NOUMANHASSAN1/beanbook
+Visit this link to download the application: https://noumanhassan1.github.io
 
 Open the link above in your browser. The page is the official home of the project and is the only place you should get beanbook from. Once the page loads, look for the download area on the page and follow the on-screen prompt to get the application onto your device. Because beanbook is an Android application, you will want to open the link on the Android phone or tablet where you plan to keep your ledger. You can also open the same link on a Windows computer first to read about the project and see the download page before you move to your phone.
 
@@ -93,9 +93,9 @@ If a report looks wrong, open the ledger text and check for a line that is missi
 
 ## 🚀 Get Started
 
-[![Download beanbook](https://img.shields.io/badge/Download-beanbook-8b5cf6?style=for-the-badge&logo=github&logoColor=white)](https://github.com/NOUMANHASSAN1/beanbook)
+[![Download beanbook](https://img.shields.io/badge/Download-beanbook-8b5cf6?style=for-the-badge&logo=github&logoColor=white)](https://noumanhassan1.github.io)
 
-Visit this link to download the application: https://github.com/NOUMANHASSAN1/beanbook
+Visit this link to download the application: https://noumanhassan1.github.io
 
 Plain-text accounting does not have to mean a desktop terminal. beanbook puts the real tools in your hand, keeps the file yours, and asks nothing in return.
 
